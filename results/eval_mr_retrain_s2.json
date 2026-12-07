@@ -1,0 +1,69 @@
+{
+ "airframe": "crazyflie",
+ "n_requests": 8000,
+ "n_feasible": 8000,
+ "n_stall_riding": 0,
+ "system": {
+  "flown_by_network_pct": 99.2875,
+  "fallback_pct": 0.7125,
+  "infeasible_flown": 0
+ },
+ "energy": {
+  "n": 8000,
+  "model": "multirotor 3.3|v_air|^2 + 5.5 W",
+  "ref_E_mean_J": 148.78823838305735,
+  "nn_E_mean_J": 149.00543730800945,
+  "ref_Ectrl_mean_J": 14.864000702353977,
+  "nn_Ectrl_mean_J": 15.081199627306056,
+  "constant_share_pct": 88.78394364946014,
+  "gap_mean": 1.8072208006618204,
+  "gap_median": 1.1168438084023482,
+  "gap_p95": 5.367201898009573,
+  "gap_total_mean": 0.15604278769658753,
+  "nn_better_pct": 0.13749999999999998,
+  "unflyable_nn": 0.6875,
+  "unflyable_ref": 0.0,
+  "stall_nn": null,
+  "certified": 99.2875,
+  "false_reject": 0.025,
+  "unsound_certificates": 0,
+  "gap_certified": 1.8084300592937537,
+  "min_turn_radius_ref_m": 3.1263899078804587e-06,
+  "min_turn_radius_nn_m": 3.154626785304649e-06,
+  "R_min_bound_m": Infinity
+ },
+ "table": {
+  "Exact model (reference)": {
+   "gap": 0.0,
+   "gap_med": 0.0,
+   "p95": 0.0,
+   "infeas": 0.0,
+   "stall": null,
+   "term": 7.003545761108398e-07
+  },
+  "Analytic unconstrained": {
+   "gap": 28.323572874069214,
+   "gap_med": 7.648039609193802,
+   "p95": 136.5897297859192,
+   "infeas": 36.32499873638153,
+   "stall": null,
+   "term": 8.940696716308594e-07
+  },
+  "Min-jerk quintic": {
+   "gap": 121.19102478027344,
+   "gap_med": 74.8561143875122,
+   "p95": 372.38032817840576,
+   "infeas": 25.737500190734863,
+   "stall": null,
+   "term": 1.0728836059570312e-06
+  },
+  "Network INT8 (QAT)": {
+   "gap": 1.8072264268994331,
+   "gap_med": 1.11671956256032,
+   "p95": 5.367034301161766,
+   "infeas": 0.6874999962747097,
+   "stall": null,
+   "term": 2.2649765014648438e-06
+  }
+ }
+}

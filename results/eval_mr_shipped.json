@@ -1,0 +1,113 @@
+{
+ "airframe": "crazyflie",
+ "n_requests": 8000,
+ "n_feasible": 8000,
+ "n_stall_riding": 0,
+ "system": {
+  "flown_by_network_pct": 99.3125,
+  "fallback_pct": 0.6875,
+  "infeasible_flown": 0
+ },
+ "energy": {
+  "n": 8000,
+  "model": "multirotor 3.3|v_air|^2 + 5.5 W",
+  "ref_E_mean_J": 148.78823838305735,
+  "nn_E_mean_J": 149.0001264046717,
+  "ref_Ectrl_mean_J": 14.864000702353977,
+  "nn_Ectrl_mean_J": 15.075888723968292,
+  "constant_share_pct": 88.78394364946014,
+  "gap_mean": 1.6794615502833807,
+  "gap_median": 1.0625832024796211,
+  "gap_p95": 5.070008429886228,
+  "gap_total_mean": 0.1518971159263101,
+  "nn_better_pct": 0.15,
+  "unflyable_nn": 0.6875,
+  "unflyable_ref": 0.0,
+  "stall_nn": null,
+  "certified": 99.3125,
+  "false_reject": 0.0,
+  "unsound_certificates": 0,
+  "gap_certified": 1.683872984102352,
+  "min_turn_radius_ref_m": 3.1263899078804587e-06,
+  "min_turn_radius_nn_m": 3.2895129478138005e-06,
+  "R_min_bound_m": Infinity
+ },
+ "knn_table_kB": 2597.65625,
+ "table": {
+  "Exact model (reference)": {
+   "gap": 0.0,
+   "gap_med": 0.0,
+   "p95": 0.0,
+   "infeas": 0.0,
+   "stall": null,
+   "term": 7.003545761108398e-07
+  },
+  "Analytic unconstrained": {
+   "gap": 28.323572874069214,
+   "gap_med": 7.648039609193802,
+   "p95": 136.5897297859192,
+   "infeas": 36.32499873638153,
+   "stall": null,
+   "term": 8.940696716308594e-07
+  },
+  "Min-jerk quintic": {
+   "gap": 121.19102478027344,
+   "gap_med": 74.8561143875122,
+   "p95": 372.38032817840576,
+   "infeas": 25.737500190734863,
+   "stall": null,
+   "term": 1.0728836059570312e-06
+  },
+  "Best linear map": {
+   "gap": 27.382680773735046,
+   "gap_med": 7.44609534740448,
+   "p95": 99.18724298477173,
+   "infeas": 21.73749953508377,
+   "stall": null,
+   "term": 6.258487701416016e-07
+  },
+  "1-NN lookup (35000 stored)": {
+   "gap": 32.176244258880615,
+   "gap_med": 5.657536536455154,
+   "p95": 135.06174087524414,
+   "infeas": 24.47499930858612,
+   "stall": null,
+   "term": 6.556510925292969e-07
+  },
+  "Network FP32": {
+   "gap": 0.9274187497794628,
+   "gap_med": 0.5274039693176746,
+   "p95": 2.889448031783104,
+   "infeas": 0.8624999783933163,
+   "stall": null,
+   "term": 1.9073486328125e-06
+  },
+  "Network INT8 (QAT)": {
+   "gap": 1.6794636845588684,
+   "gap_med": 1.0624113492667675,
+   "p95": 5.070076882839203,
+   "infeas": 0.6874999962747097,
+   "stall": null,
+   "term": 1.7881393432617188e-06
+  },
+  "Network fixed point (HLS)": {
+   "gap": 1.5948638319969177,
+   "gap_med": 1.0207423008978367,
+   "p95": 4.862780496478081,
+   "infeas": 0.6250000093132257,
+   "stall": null,
+   "term": 8.106231689453125e-06
+  }
+ },
+ "timing": {
+  "ref_wall_ms": 8.857497300007253,
+  "ref_wall_p5_ms": 7.217698400023664,
+  "ref_wall_p95_ms": 13.027950499980534,
+  "ref_core_ms": 1.17024356,
+  "solves_per_plan": 1.0,
+  "solver": "ShearSOCP",
+  "nn_c_us": 9.5773,
+  "nn_torch_batch1_us": 5262.912487999984,
+  "cert_python_us": 48.30391200016493
+ }
+}

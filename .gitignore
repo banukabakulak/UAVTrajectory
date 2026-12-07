@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+data/*_train.npz
+data/*_val.npz
+export_*/batch_*.txt
+hls/tb_* 
+!hls/tb_traj_net_hls.cpp
+!hls/tb_power.sv
+hls/rb*_*
+hls/diag_bin
+hls/traj_net_hls_*/
+hls/impl_*/
+hls/pwr_*/
+logs/
+*.log

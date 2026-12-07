@@ -1,0 +1,77 @@
+{
+ "airframe": "fixedwing",
+ "n_requests": 2540,
+ "n_feasible": 2000,
+ "n_stall_riding": 255,
+ "routing": {
+  "accuracy": 89.21259641647339,
+  "precision": 88.08907270431519,
+  "recall": 97.47850894927979,
+  "infeasible_routed": 91.66666865348816,
+  "stall_riding_routed": 27.450981736183167,
+  "in_domain_served": 97.47850894927979
+ },
+ "system": {
+  "flown_by_network_pct": 80.60000000000001,
+  "fallback_pct": 19.400000000000002,
+  "infeasible_flown": 0
+ },
+ "energy": {
+  "n": 1745,
+  "model": "FixedWingPower(Skywalker X8: m=3.364 kg, S=0.75 m^2, C_D=0.058-0.034C_L+0.225C_L^2, eta=0.5, P_av=8.0 W)",
+  "ref_E_mean_J": 6315.364255291462,
+  "nn_E_mean_J": 6579.590630281262,
+  "ref_Ectrl_mean_J": 6182.915194797839,
+  "nn_Ectrl_mean_J": 6447.14156978764,
+  "constant_share_pct": 2.171216217197404,
+  "gap_mean": 3.9679804411730144,
+  "gap_median": 2.7167360260811604,
+  "gap_p95": 11.98645459397289,
+  "gap_total_mean": 3.8636954312727068,
+  "nn_better_pct": 0.6876790830945558,
+  "unflyable_nn": 7.048710601719198,
+  "unflyable_ref": 0.0,
+  "stall_nn": 0.6303724928366762,
+  "certified": 92.83667621776505,
+  "false_reject": 0.1146131805157593,
+  "unsound_certificates": 0,
+  "gap_certified": 4.0395680489122405,
+  "min_turn_radius_ref_m": 2.6349272615644956,
+  "min_turn_radius_nn_m": 16.647117514168087,
+  "R_min_bound_m": 42.25
+ },
+ "table": {
+  "Exact model (reference)": {
+   "gap": 0.0,
+   "gap_med": 0.0,
+   "p95": 0.0,
+   "infeas": 0.0,
+   "stall": 0.0,
+   "term": 3.427267074584961e-07
+  },
+  "Analytic unconstrained": {
+   "gap": 1.1564787477254868,
+   "gap_med": 0.1414956757798791,
+   "p95": 21.51821404695511,
+   "infeas": 67.6217794418335,
+   "stall": 1.6618911176919937,
+   "term": 5.960464477539062e-07
+  },
+  "Min-jerk quintic": {
+   "gap": 116.70858860015869,
+   "gap_med": 59.104931354522705,
+   "p95": 539.1144275665283,
+   "infeas": 100.0,
+   "stall": 100.0,
+   "term": 7.152557373046875e-07
+  },
+  "Network INT8 (QAT)": {
+   "gap": 3.9679817855358124,
+   "gap_med": 2.716744691133499,
+   "p95": 11.98647990822792,
+   "infeas": 7.048710435628891,
+   "stall": 0.6303724832832813,
+   "term": 7.152557373046875e-07
+  }
+ }
+}
